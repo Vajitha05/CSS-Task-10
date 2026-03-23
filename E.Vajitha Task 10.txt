@@ -1,0 +1,115 @@
+1. Build a row or column of boxes inside a flex container and control their alignment, spacing, and layout direction using Flexbox.
+
+Ans: <!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: flex;
+  flex-direction: row; /* change to column if needed */
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  height: 200px;
+  border: 2px solid black;
+}
+
+.box {
+  width: 60px;
+  height: 60px;
+  background: blue;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+</body>
+</html>
+
+
+2. Create a web layout with a flex container that holds 3 child boxes.
+
+Ans: <!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  flex: 1;
+  height: 100px;
+  background: blue;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="box">Box 1</div>
+  <div class="box">Box 2</div>
+  <div class="box">Box 3</div>
+</div>
+
+</body>
+</html>
+
+3. Use the following Flexbox properties to:
+
+	Display the container as a flexbox.
+        Set the direction (row or column).
+        Adjust horizontal alignment using justify-content.
+        Adjust vertical alignment using align-items.
+        Add spacing between items using gap.
+
+Ans:  <!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: flex;                 
+  flex-direction: row;          
+  justify-content: center;       
+  align-items: center;           
+  gap: 15px;              
+  height: 200px;
+  border: 2px solid black;
+}
+
+.box {
+  width: 60px;
+  height: 60px;
+  background: blue;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+</body>
+</html>
